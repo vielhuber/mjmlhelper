@@ -17,3 +17,4 @@
 !mjmlhelper.example.json
 !README.md
 /boilerplate/node_modules/
+/boilerplate/package-lock.json
