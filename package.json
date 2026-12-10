@@ -1,6 +1,6 @@
 {
     "name": "mjmlhelper",
-    "version": "2.4.1",
+    "version": "2.4.2",
     "description": "",
     "main": "mjmlhelper.js",
     "dependencies": {
@@ -16,6 +16,7 @@
         "prettier": "^3.10.1"
     },
     "overrides": {
+        "css-what@<8.1.0": "^8.1.0",
         "glob": "^14.0.6",
         "js-beautify": "^2.0.3",
         "js-yaml": "^4.2.0",
